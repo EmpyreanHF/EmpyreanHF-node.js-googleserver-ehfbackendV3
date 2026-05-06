@@ -1,0 +1,19 @@
+{
+  "name": "membership-portal",
+  "version": "2.0.0",
+  "description": "EHF Membership registration backend — email, QR code, config delivery",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev":   "node --watch server.js"
+  },
+  "dependencies": {
+    "express":       "^4.18.2",
+    "cors":          "^2.8.5",
+    "@sendgrid/mail":"^7.7.0",
+    "qrcode":        "^1.5.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
